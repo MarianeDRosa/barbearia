@@ -1,0 +1,241 @@
+/* style.css - Barbearia Stylus */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #cccccc;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+    max-width: 750px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background-color: #4a4a4a;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+}
+
+.cabecalho h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+.cabecalho .slogan {
+    font-size: 14px;
+    color: #cccccc;
+    background-color: #5a5a5a;
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 25px;
+}
+
+/* CONTEÚDO */
+.conteudo {
+    padding: 25px;
+    background: white;
+}
+
+/* CHAMADA */
+.chamada {
+    background-color: #f5f5f5;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 25px;
+    border-left: 3px solid #888888;
+}
+
+.chamada p {
+    font-size: 15px;
+    color: #333333;
+    line-height: 1.4;
+}
+
+.chamada .detalhes {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 8px;
+}
+
+.chamada i {
+    color: #666666;
+    margin-right: 5px;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+.secao-fotos h2,
+.secao-servicos h2,
+.secao-contato h2 {
+    font-size: 18px;
+    color: #4a4a4a;
+    border-left: 4px solid #888888;
+    padding-left: 12px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* GALERIA DE FOTOS */
+.galeria {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.foto {
+    width: 210px;
+    height: 150px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #f0f0f0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* SERVIÇOS */
+.caixa-servicos {
+    background-color: #f8f8f8;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    border-left: 3px solid #888888;
+}
+
+.caixa-servicos p {
+    font-size: 14px;
+    color: #444444;
+    line-height: 1.6;
+}
+
+.caixa-servicos i {
+    color: #666666;
+    margin-right: 8px;
+}
+
+/* CONTATO */
+.caixa-contato {
+    background-color: #f5f5f5;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+}
+
+.caixa-contato p {
+    font-size: 14px;
+    color: #444444;
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.destaque {
+    background-color: #6a6a6a;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.tag-whatsapp {
+    background-color: #25D366;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+    margin-left: 5px;
+}
+
+/* BOTÃO WHATSAPP */
+.botao-whatsapp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 35px;
+    border-radius: 40px;
+    width: fit-content;
+    margin: 20px auto;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    transition: background-color 0.2s;
+    box-shadow: 0 3px 8px rgba(37, 211, 102, 0.3);
+}
+
+.botao-whatsapp i {
+    font-size: 18px;
+}
+
+.botao-whatsapp:hover {
+    background-color: #20b859;
+}
+
+/* LINHA DIVISÓRIA */
+.linha {
+    border: none;
+    border-top: 1px dashed #cccccc;
+    margin: 20px 0 15px;
+}
+
+/* RODAPÉ */
+.rodape {
+    text-align: center;
+    font-size: 13px;
+    color: #666666;
+    padding: 5px 0;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .cabecalho h1 {
+        font-size: 22px;
+    }
+    
+    .conteudo {
+        padding: 18px;
+    }
+    
+    .foto {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    .botao-whatsapp {
+        padding: 10px 25px;
+        font-size: 14px;
+    }
+}
